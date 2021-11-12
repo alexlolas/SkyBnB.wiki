@@ -26,7 +26,7 @@ SkyBnB is an Airbnb clone that allows people to post venues that are available f
 * Users will be able to reply to comments to create threads
 * Comments will be likable by other users.
 
-### 7. Production ReadMe (11/31/2021 1 day)
+### 7. Production ReadMe (12/1/2021 1 day)
 
 
 
