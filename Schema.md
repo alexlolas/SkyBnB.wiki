@@ -32,3 +32,17 @@
 * indexed on `author_id`
 * indexed on `location`
 
+## `ratings`
+
+|  column name |  data type |  details |
+|---|---|---|
+|  `id` |  integer |  not null, primary key |
+|  `user_id` | integer  | not null, indexed, foreign key  |
+|  `listing_id` |  integer | not null, indexed, foreign key  |
+|  `created_at` | datetime  |  not null |
+|  `updated_at` | datetime  |  not null |
+
+* `user_id` references `users`
+* `listing_id` references `listings`
+* index on [:listing_id, :user_id], unique: true
+
