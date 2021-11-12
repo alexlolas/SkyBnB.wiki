@@ -1,5 +1,7 @@
 # Postgres Database Schema
 
+## `users`
+
 |  column name | data type  |  details |
 |---|---|---|
 | `id`  |  integer | not null, primary key |
@@ -14,6 +16,8 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+## `listings`
+
 |  column name | data type  |  details |
 |---|---|---|
 | `id`  |  integer | not null, primary key  |
@@ -23,3 +27,8 @@
 |  `author_id` |  integer |  not null, indexed, foreign key |
 |  `created_at` | datetime  |  not null |
 |  `updated_at` |  datetime | not null  |
+
+* `author_id` references `users`
+* indexed on `author_id`
+* indexed on `location`
+
