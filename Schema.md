@@ -46,3 +46,35 @@
 * `listing_id` references `listings`
 * index on [:listing_id, :user_id], unique: true
 
+## `comments`
+
+| column name | data type  |  details |
+|---|---|---|
+|  `id` | integer  | not null, primary key  |
+|  `user_id` | integer  | not null, indexed, foreign key  |
+|  `body` | string  | not null  |
+| 'listing_id'  | integer  |  not null, indexed, foreign key |
+| `created_at`  |  datetime | not null  |
+|  `updated_at` | datetime  | not null  |
+
+* `user_id` references `users`
+* `listing_id` references `listings`
+* indexed on `user_id`
+* indexed on `listing_id`
+
+## `likes`
+
+| column name  |  data type |  details |
+|---|---|---|
+|  `id` |  integer |  not null, primary key |
+|  `user_id` | integer  | not null, indexed, foreign key  |
+|  `comment_id` |  integer | not null, indexed, foreign key   |
+|  `created_at` | datetime  |  not null |
+|  `updated_at` |  datetime | not null  |
+
+* `user_id` references `users`
+* `comment_id` references `comments`
+* indexed on `user_id`
+* indexed on `comment_id`
+
+
