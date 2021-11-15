@@ -66,5 +66,16 @@
          userId: 10,
          commentId: 1,
       }
-    }
+    },
+    ui: {
+      loading: true/false,
+      modal: true/false
+    },
+    errors: {
+      login: ["Incorrect username/password combination"],
+      commentsForm: ["Comments body cannot be blank"],
+      ratingValue: ["Ratings value cannot be empty"],
+      listingsForm: ["Listings title/body cannot be blank"]
+    },
+    session: { currentUserId: 10 }
 }
