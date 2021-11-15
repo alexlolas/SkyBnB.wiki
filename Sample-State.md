@@ -25,7 +25,7 @@
       }
     },
     users: {
-     5: {
+      5: {
         id: 5,
         username: "johngreen32",
         email: "johngreen@yahoo.com"    
@@ -44,7 +44,7 @@
          commentId: 1,
          listingId: 1
       },
-     2: {
+      2: {
          id: 2, 
          userId: 10,
          body: "House is a little small",
