@@ -1,6 +1,8 @@
 Welcome to the SkyBnB wiki!
 # SkyBnB Design Documents
 
+[SkyBnB Live](https://github.com/alexlolas/SkyBnB/wiki)
+
 * [MVP List](https://github.com/alexlolas/SkyBnB/wiki/MVP-list)
 * [Schema](https://github.com/alexlolas/SkyBnB/wiki/Schema)
 
