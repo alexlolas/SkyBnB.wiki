@@ -37,6 +37,7 @@
 |  column name |  data type |  details |
 |---|---|---|
 |  `id` |  integer |  not null, primary key |
+|  `rating` |  integer |  not null |
 |  `user_id` | integer  | not null, indexed, foreign key  |
 |  `listing_id` |  integer | not null, indexed, foreign key  |
 |  `created_at` | datetime  |  not null |
@@ -53,7 +54,7 @@
 |  `id` | integer  | not null, primary key  |
 |  `user_id` | integer  | not null, indexed, foreign key  |
 |  `body` | string  | not null  |
-| 'listing_id'  | integer  |  not null, indexed, foreign key |
+| `listing_id`  | integer  |  not null, indexed, foreign key |
 | `created_at`  |  datetime | not null  |
 |  `updated_at` | datetime  | not null  |
 
