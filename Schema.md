@@ -12,9 +12,9 @@
 |  `created_at` | datetime  | not null  |
 |  `updated_at` |  datetime | not null  |
 
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+* indexed on `username, unique: true`
+* indexed on `email, unique: true`
+* indexed on `session_token, unique: true`
 
 ## `listings`
 
@@ -45,7 +45,7 @@
 
 * `user_id` references `users`
 * `listing_id` references `listings`
-* index on [:listing_id, :user_id], unique: true
+* indexed on [`listing_id`, `user_id`], unique: true
 
 ## `comments`
 
@@ -54,6 +54,7 @@
 |  `id` | integer  | not null, primary key  |
 |  `user_id` | integer  | not null, indexed, foreign key  |
 |  `body` | string  | not null  |
+|  `comment_id` | integer  | not null, indexed |
 | `listing_id`  | integer  |  not null, indexed, foreign key |
 | `created_at`  |  datetime | not null  |
 |  `updated_at` | datetime  | not null  |
@@ -62,6 +63,7 @@
 * `listing_id` references `listings`
 * indexed on `user_id`
 * indexed on `listing_id`
+* indexed on `comment_id`
 
 ## `likes`
 
