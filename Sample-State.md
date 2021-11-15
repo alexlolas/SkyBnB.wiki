@@ -9,14 +9,14 @@
         location: "San Francisco",
         authorId: 5,
       },
-     2: {
+      2: {
         id: 2,
         title: "House for a large sized group",
         body: "6 bedroom house that houses up to 12 people",
         location: "San Jose",
         authorId: 10,
       },
-     3: {
+      3: {
         id: 3,
         title: "House for a small sized group",
         body: "2 bedroom house that houses up to 4 people",
@@ -55,10 +55,16 @@
     ratings: {
       1: {
          id: 1, 
+         rating: 5,
          userId: 5,
-         body: "This house is nice",
+         listingId: 1,
+      }
+    },
+    likes: {
+      1: {
+         id: 1, 
+         userId: 10,
          commentId: 1,
-         listingId: 1
-      },
-  },
+      }
+    }
 }
