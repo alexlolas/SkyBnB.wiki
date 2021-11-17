@@ -1,3 +1,4 @@
+## Frontend Routes
 
 * `/`
   * `HomePage`
