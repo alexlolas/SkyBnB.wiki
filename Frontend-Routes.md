@@ -9,39 +9,28 @@
 * `/listings`
   * `ListingsIndex`
     * `ListingsIndexItem`
-* `/ratings`
-  * `RatingsIndex`
-   * `RatingsIndexItem`
 * `/comments`
   * `CommentsIndex`
    * `CommentsIndexItem`
-* `/likes`
-  * `LikesIndex`
-   * `LikesIndexItem`
 * `/users/:userID`
   * `ProfileComponent`
   * `ListingIndex`
-  * `CommentsIndex`
-  * `RatingsIndex`
    * `ListingIndexItem`
 * `/listings/new`
   * `ListingsForm`
 * `/listings/:listingsId`
   * `ListingsShow`
+   * `RatingsShow`
+   * `CommentsShow`
+   * `LikesShow`
 * `/listings/:listingsId/edit`
   * `ListingsForm`
+  * `CommentsForm`
+  * `RatingsForm`
+  * `LikesShow`
 * `/comments/new`
   * `CommentsForm`
-* `/comments/:commentId`
-  * `CommentsShow`
-* `/comments/:comments:Id/edit`
-  * `CommentsForm`
-* `/ratings/new`
-  * `RatingsForm`
-* `/ratings/:ratingsId`
-  * `RatingsShow`
-* `/ratings/:ratingsId/edit`
-  * `RatingsForm`
+
 
 
 
