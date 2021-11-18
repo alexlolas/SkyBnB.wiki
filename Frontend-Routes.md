@@ -23,13 +23,15 @@
    * `RatingsShow`
    * `CommentsShow`
    * `LikesShow`
+   * `CommentsForm`
+   * `RatingsForm`
+   * `LikesForm`
 * `/listings/:listingsId/edit`
   * `ListingsForm`
   * `CommentsForm`
   * `RatingsForm`
   * `LikesShow`
-* `/comments/new`
-  * `CommentsForm`
+
 
 
 
