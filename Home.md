@@ -7,5 +7,6 @@ Welcome to the SkyBnB wiki!
 * [Schema](https://github.com/alexlolas/SkyBnB/wiki/Schema)
 * [Sample State](https://github.com/alexlolas/SkyBnB/wiki/Sample-State)
 * [Frontend Routes](https://github.com/alexlolas/SkyBnB/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/alexlolas/SkyBnB/wiki/Backend-Routes)
 
 
